@@ -8,4 +8,6 @@ To run the code for the different position of the UE in its path, one can run th
 
 this script is an example for creating UE path and runnig the code.
 
+# Modification of the input parameters
+There is also a **param.yaml** file in order to change the input of the simulator as explained in the paper.
 
