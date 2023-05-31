@@ -6,6 +6,6 @@ To run the code for the different position of the UE in its path, one can run th
     `chmod +x run_test_shel.sh`  
     `./run_test_shel.sh`
 
-this script is an example for creating UE path and  runnig the code.
+this script is an example for creating UE path and runnig the code.
 
 
