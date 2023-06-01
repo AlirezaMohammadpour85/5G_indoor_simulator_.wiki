@@ -1,4 +1,4 @@
-The code is divided into two layers written in python. The layer0 of the code is tested on Ubuntu 18.04, 20.04 and 22.04.
+The code is divided into two separate layers written in python. The both layers are tested on Ubuntu 18.04, 20.04 and 22.04.
 In order to install all the prerquirements of the code one needs to follows these steps:  
 
 - Make sure that python is installed. Then create the virtual environment and activate it.  
